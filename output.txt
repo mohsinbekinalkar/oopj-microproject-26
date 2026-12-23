@@ -1,0 +1,33 @@
+===== 1. Exact matches =====
+Argument: int 10
+  display(int)    called, value = 10
+Argument: double 3.14
+  display(double) called, value = 3.14
+Argument: String "Hello"
+  display(String) called, value = Hello
+
+===== 2. Widening (no exact match) =====
+Argument: byte 5
+  display(int)    called, value = 5
+Argument: short 200
+  display(int)    called, value = 200
+Argument: char 'A'
+  display(int)    called, value = 65
+Argument: long 100000L
+  display(double) called, value = 100000.0
+Argument: float 2.5f
+  display(double) called, value = 2.5
+
+===== 3. Objects =====
+Argument: Student object
+  display(Object) called, value = Mohsin (2BL25CS059)
+Argument: Integer object 50
+  display(Object) called, value = 50
+
+===== 4. Edge cases =====
+Argument: null
+  display(String) called, value = null
+Argument: (Object) "Hello"
+  display(Object) called, value = Hello
+Argument: (int) 9.99
+  display(int)    called, value = 9
